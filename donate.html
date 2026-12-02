@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donate — Hearthstone Community Foundation</title>
+    <meta name="description" content="Make a one-time or monthly tax-deductible gift to Hearthstone Community Foundation. 88% goes directly to neighborhood programs." />
+    <meta property="og:title" content="Support Hearthstone Community Foundation" />
+    <meta property="og:description" content="Give once or monthly to fund youth literacy, fresh pantry hubs, and career training." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/src/assets/images/hero_foundation_community_1796228209946.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script type="module" src="/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-wordmark" href="index.html">Hearthstone Foundation</a>
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="about.html">About</a>
+          <a href="programs.html">Programs</a>
+          <a href="impact.html">Impact</a>
+          <a href="get-involved.html">Get Involved</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-primary btn-sm" href="donate.html" aria-current="page">Donate</a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu" data-menu-toggle>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" class="mobile-drawer" aria-label="Mobile navigation" hidden>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="transparency.html">Transparency</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="donate.html" aria-current="page">Donate</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro">
+        <div class="container">
+          <span class="kicker">Invest in Neighborhood Permanence</span>
+          <h1>Give directly to local learning, food security, and trades.</h1>
+          <p class="lead">
+            Every contribution supports free community services with 88 cents of each dollar funding direct neighborhood programming.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="split-layout">
+            <form id="donate-form" class="card form-stack" novalidate>
+              <div>
+                <span class="kicker">Gift Frequency</span>
+                <div class="segmented-group" role="group" aria-label="Donation frequency">
+                  <button class="segmented-btn" type="button" data-frequency="one-time" aria-pressed="true">One-Time Gift</button>
+                  <button class="segmented-btn" type="button" data-frequency="monthly" aria-pressed="false">Monthly Sustainer</button>
+                </div>
+              </div>
+
+              <div>
+                <span class="kicker">Select Amount (USD)</span>
+                <div class="amount-grid" role="group" aria-label="Suggested donation amounts">
+                  <button class="amount-btn" type="button" data-amount="25" aria-pressed="false">$25</button>
+                  <button class="amount-btn" type="button" data-amount="50" aria-pressed="true">$50</button>
+                  <button class="amount-btn" type="button" data-amount="100" aria-pressed="false">$100</button>
+                  <button class="amount-btn" type="button" data-amount="250" aria-pressed="false">$250</button>
+                </div>
+                <div class="field" style="margin-top: 0.85rem;">
+                  <label for="custom-amount">Or enter custom amount ($5 minimum)</label>
+                  <input id="custom-amount" name="customAmount" type="number" min="5" step="1" placeholder="e.g. 75" />
+                </div>
+              </div>
+
+              <p id="donate-impact-note" style="padding: 0.85rem 1rem; background: var(--surface); border-radius: var(--radius-sm); font-size: 0.9375rem; color: var(--ink);">
+                $50 funds four weeks of youth reading materials and mentor sessions.
+              </p>
+
+              <div class="field">
+                <label for="donate-program">Designate your gift</label>
+                <select id="donate-program" name="program">
+                  <option value="where-needed">Where Most Needed (General Mission Fund)</option>
+                  <option value="literacy-bridge">Literacy Bridge (Youth Reading)</option>
+                  <option value="harvest-hub">Harvest Hub Pantry (Food Security)</option>
+                  <option value="trade-pathways">Trade Pathways (Adult Apprenticeships)</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="donor-name">Full name</label>
+                  <input id="donor-name" name="donorName" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="donor-email">Email for tax receipt</label>
+                  <input id="donor-email" name="donorEmail" type="email" autocomplete="email" required />
+                </div>
+              </div>
+
+              <button id="donate-submit" class="btn btn-primary" type="submit">Complete $50 One-Time Gift</button>
+              <div id="donate-status" class="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+
+            <aside class="card" aria-label="Donor trust and tax status">
+              <span class="kicker">Donor Trust &amp; Registration</span>
+              <h2>Stewardship you can verify</h2>
+              <p>
+                Replace the registration identifiers below with your official nonprofit determination letter details before going live.
+              </p>
+              <dl class="dl-grid">
+                <div class="dl-row">
+                  <dt>Tax Status</dt>
+                  <dd>Registered 501(c)(3) public charity; gifts are tax-deductible to the extent permitted by law.</dd>
+                </div>
+                <div class="dl-row">
+                  <dt>Registration ID</dt>
+                  <dd class="tabular">EIN: [XX-XXXXXXX] · State Charity Reg: [OR-000000]</dd>
+                </div>
+                <div class="dl-row">
+                  <dt>Fund Split</dt>
+                  <dd class="tabular">88% Direct Programs · 7% Administration · 5% Fundraising</dd>
+                </div>
+                <div class="dl-row">
+                  <dt>Other Ways</dt>
+                  <dd>Check by mail, Donor-Advised Fund (DAF), or employer match via hello@hearthstonefoundation.org.</dd>
+                </div>
+              </dl>
+              <div class="btn-row">
+                <a class="btn btn-secondary btn-sm" href="transparency.html">View Form 990 &amp; Annual Reports</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="brand-wordmark" style="color: #ffffff; margin-bottom: 0.75rem;">Hearthstone Foundation</p>
+            <p style="font-size: 0.9375rem; color: #d6d0c7;">Advancing neighborhood literacy, fresh food access, and skilled career pathways since 2016.</p>
+          </div>
+          <div>
+            <p class="footer-heading">Foundation</p>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About &amp; Leadership</a></li>
+              <li><a href="programs.html">Our Programs</a></li>
+              <li><a href="impact.html">Measured Impact</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer-heading">Take Action</p>
+            <ul class="footer-links">
+              <li><a href="donate.html">Make a Gift</a></li>
+              <li><a href="get-involved.html">Volunteer &amp; Partner</a></li>
+              <li><a href="transparency.html">Annual Reports &amp; 990s</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer-heading">Office &amp; Tax Status</p>
+            <p style="font-size: 0.875rem; color: #d6d0c7;">
+              418 Cedar Mill Lane, Suite 200<br />Portland, OR 97214<br />hello@hearthstonefoundation.org<br />Registered 501(c)(3) · EIN: [XX-XXXXXXX]
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Hearthstone Community Foundation.</span>
+          <span><a href="transparency.html">Financial Transparency</a> · <a href="contact.html">Accessibility</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

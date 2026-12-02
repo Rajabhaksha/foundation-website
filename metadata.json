@@ -1,0 +1,6 @@
+{
+  "name": "Hearthstone Community Foundation",
+  "description": "A charitable and educational foundation advancing youth literacy, neighborhood food security, and vocational pathways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
